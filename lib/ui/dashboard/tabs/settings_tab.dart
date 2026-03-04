@@ -6,9 +6,9 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:provider/provider.dart';
 import 'package:toggle_switch/toggle_switch.dart';
 
-import '../../core/app_style.dart';
-import '../../core/providers/thememode_provider.dart';
-import '../../core/strings_manager.dart';
+import '../../../core/app_style.dart';
+import '../../../core/providers/thememode_provider.dart';
+import '../../../core/strings_manager.dart';
 
 class SettingsTab extends StatefulWidget {
   const SettingsTab({super.key});

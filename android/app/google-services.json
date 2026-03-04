@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "756075588111",
+    "project_id": "oasisadminandteachers",
+    "storage_bucket": "oasisadminandteachers.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:756075588111:android:acd31ef6b811b47eded17a",
+        "android_client_info": {
+          "package_name": "com.oasisdemaadi.oasis_staff"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCihQ66TyteFu8sSn0Fipn_xe_4RzBkGLs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,4 +1,4 @@
-package com.example.oasis_staff
+package com.oasisdemaadi.oasis_staff
 
 import io.flutter.embedding.android.FlutterActivity
 
